@@ -1,3 +1,4 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/chocolascript-glitch/CHOCOLA-CODE-SNIPER/refs/heads/main/script.lua"))()
 --// SERVICES
 local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
